@@ -1,0 +1,69 @@
+Config(m_elems=20, fov=(-25.0, 25.0), snr_range=(0.0, 40.0), hidden=(64, 64, 128, 256, 512, 1024, 2048, 256), spectrum_features=False, loss_type='closest', paper_amplitudes=False, residual=False, separate_classifier=False, batch_size=1024, steps=60000, lr=0.002, weight_decay=0.0001, warmup_steps=200, angle_weight=10.0, eval_every=1000, val_size=20000, seed=73, device='cuda', trained_on='')
+parameters: 3,341,134
+step   1000 | train 1.2775 | val 0.9823 | val acc 0.591 | val rmse 9.48 deg | 0.4 min
+step   2000 | train 0.9150 | val 0.8481 | val acc 0.643 | val rmse 9.12 deg | 0.8 min
+step   3000 | train 0.8198 | val 0.7891 | val acc 0.671 | val rmse 8.95 deg | 1.1 min
+step   4000 | train 0.7673 | val 0.7345 | val acc 0.695 | val rmse 8.69 deg | 1.5 min
+step   5000 | train 0.7336 | val 0.7096 | val acc 0.703 | val rmse 8.62 deg | 1.9 min
+step   6000 | train 0.7098 | val 0.6848 | val acc 0.716 | val rmse 8.59 deg | 2.3 min
+step   7000 | train 0.6896 | val 0.6755 | val acc 0.722 | val rmse 8.47 deg | 2.7 min
+step   8000 | train 0.6754 | val 0.6555 | val acc 0.732 | val rmse 8.66 deg | 3.1 min
+step   9000 | train 0.6635 | val 0.6379 | val acc 0.739 | val rmse 8.38 deg | 3.5 min
+step  10000 | train 0.6543 | val 0.6326 | val acc 0.744 | val rmse 8.36 deg | 3.9 min
+step  11000 | train 0.6459 | val 0.6288 | val acc 0.747 | val rmse 8.44 deg | 4.3 min
+step  12000 | train 0.6384 | val 0.6135 | val acc 0.751 | val rmse 8.49 deg | 4.8 min
+step  13000 | train 0.6275 | val 0.6107 | val acc 0.754 | val rmse 8.43 deg | 5.2 min
+step  14000 | train 0.6232 | val 0.6057 | val acc 0.754 | val rmse 8.42 deg | 5.6 min
+step  15000 | train 0.6186 | val 0.6032 | val acc 0.757 | val rmse 8.48 deg | 6.0 min
+step  16000 | train 0.6130 | val 0.5946 | val acc 0.761 | val rmse 8.49 deg | 6.4 min
+step  17000 | train 0.6068 | val 0.5892 | val acc 0.765 | val rmse 8.40 deg | 6.8 min
+step  18000 | train 0.6024 | val 0.5827 | val acc 0.766 | val rmse 8.37 deg | 7.2 min
+step  19000 | train 0.5983 | val 0.5814 | val acc 0.767 | val rmse 8.42 deg | 7.6 min
+step  20000 | train 0.5953 | val 0.5806 | val acc 0.767 | val rmse 8.38 deg | 8.0 min
+step  21000 | train 0.5914 | val 0.5711 | val acc 0.771 | val rmse 8.32 deg | 8.4 min
+step  22000 | train 0.5890 | val 0.5709 | val acc 0.770 | val rmse 8.34 deg | 8.9 min
+step  23000 | train 0.5854 | val 0.5621 | val acc 0.775 | val rmse 8.39 deg | 9.3 min
+step  24000 | train 0.5816 | val 0.5613 | val acc 0.776 | val rmse 8.37 deg | 9.7 min
+step  25000 | train 0.5781 | val 0.5575 | val acc 0.777 | val rmse 8.37 deg | 10.1 min
+step  26000 | train 0.5754 | val 0.5572 | val acc 0.777 | val rmse 8.43 deg | 10.5 min
+step  27000 | train 0.5742 | val 0.5554 | val acc 0.779 | val rmse 8.26 deg | 11.0 min
+step  28000 | train 0.5702 | val 0.5501 | val acc 0.781 | val rmse 8.22 deg | 11.4 min
+step  29000 | train 0.5672 | val 0.5455 | val acc 0.782 | val rmse 8.21 deg | 11.8 min
+step  30000 | train 0.5657 | val 0.5428 | val acc 0.783 | val rmse 8.23 deg | 12.2 min
+step  31000 | train 0.5651 | val 0.5422 | val acc 0.787 | val rmse 8.30 deg | 12.6 min
+step  32000 | train 0.5601 | val 0.5419 | val acc 0.784 | val rmse 8.33 deg | 13.1 min
+step  33000 | train 0.5595 | val 0.5404 | val acc 0.786 | val rmse 8.32 deg | 13.5 min
+step  34000 | train 0.5547 | val 0.5365 | val acc 0.789 | val rmse 8.21 deg | 13.9 min
+step  35000 | train 0.5553 | val 0.5346 | val acc 0.787 | val rmse 8.30 deg | 14.3 min
+step  36000 | train 0.5532 | val 0.5333 | val acc 0.789 | val rmse 8.27 deg | 14.7 min
+step  37000 | train 0.5508 | val 0.5322 | val acc 0.789 | val rmse 8.26 deg | 15.1 min
+step  38000 | train 0.5486 | val 0.5282 | val acc 0.792 | val rmse 8.27 deg | 15.5 min
+step  39000 | train 0.5462 | val 0.5266 | val acc 0.792 | val rmse 8.32 deg | 15.9 min
+step  40000 | train 0.5438 | val 0.5263 | val acc 0.791 | val rmse 8.26 deg | 16.3 min
+step  41000 | train 0.5418 | val 0.5224 | val acc 0.794 | val rmse 8.27 deg | 16.7 min
+step  42000 | train 0.5413 | val 0.5210 | val acc 0.795 | val rmse 8.30 deg | 17.1 min
+step  43000 | train 0.5381 | val 0.5192 | val acc 0.796 | val rmse 8.28 deg | 17.5 min
+step  44000 | train 0.5374 | val 0.5195 | val acc 0.795 | val rmse 8.26 deg | 17.9 min
+step  45000 | train 0.5380 | val 0.5175 | val acc 0.796 | val rmse 8.28 deg | 18.3 min
+step  46000 | train 0.5360 | val 0.5162 | val acc 0.797 | val rmse 8.25 deg | 18.7 min
+step  47000 | train 0.5331 | val 0.5148 | val acc 0.798 | val rmse 8.24 deg | 19.1 min
+step  48000 | train 0.5340 | val 0.5156 | val acc 0.798 | val rmse 8.26 deg | 19.4 min
+step  49000 | train 0.5332 | val 0.5140 | val acc 0.798 | val rmse 8.19 deg | 19.8 min
+step  50000 | train 0.5317 | val 0.5135 | val acc 0.798 | val rmse 8.27 deg | 20.2 min
+step  51000 | train 0.5302 | val 0.5130 | val acc 0.798 | val rmse 8.24 deg | 20.5 min
+step  52000 | train 0.5300 | val 0.5123 | val acc 0.799 | val rmse 8.24 deg | 20.9 min
+step  53000 | train 0.5294 | val 0.5105 | val acc 0.801 | val rmse 8.25 deg | 21.3 min
+step  54000 | train 0.5279 | val 0.5105 | val acc 0.800 | val rmse 8.22 deg | 21.7 min
+step  55000 | train 0.5267 | val 0.5117 | val acc 0.800 | val rmse 8.24 deg | 22.1 min
+step  56000 | train 0.5274 | val 0.5094 | val acc 0.800 | val rmse 8.22 deg | 22.5 min
+step  57000 | train 0.5267 | val 0.5096 | val acc 0.801 | val rmse 8.23 deg | 22.9 min
+step  58000 | train 0.5266 | val 0.5097 | val acc 0.800 | val rmse 8.24 deg | 23.3 min
+step  59000 | train 0.5274 | val 0.5092 | val acc 0.801 | val rmse 8.23 deg | 23.7 min
+step  60000 | train 0.5271 | val 0.5089 | val acc 0.801 | val rmse 8.22 deg | 24.1 min
+saved checkpoints/model_closest.pt
+SNR [dB]      : [0, 5, 10, 15, 20, 25, 30, 35, 40]
+RMSE k=1 [deg]: [6.44, 3.67, 2.74, 1.07, 0.71, 0.34, 0.14, 0.13, 0.13]
+RMSE k=2 [deg]: [8.68, 6.87, 5.18, 4.29, 3.25, 2.84, 2.1, 2.41, 2.46]
+RMSE k=3 [deg]: [8.57, 7.08, 5.71, 4.9, 4.23, 3.74, 3.53, 3.54, 3.49]
+RMSE k=4 [deg]: [7.89, 6.85, 5.91, 5.34, 4.71, 4.5, 4.38, 4.42, 4.39]
+P(correct k)  : [0.507, 0.65, 0.754, 0.809, 0.849, 0.865, 0.875, 0.877, 0.883]
